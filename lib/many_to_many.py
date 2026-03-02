@@ -1,5 +1,5 @@
 class Author:
-    all = []
+    all =  []
 
     def __init__(self, name):
         if not isinstance(name, str):
